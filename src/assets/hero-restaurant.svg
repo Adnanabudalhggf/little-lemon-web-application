@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Little Lemon restaurant table</title>
+  <desc id="desc">A bright illustration of a restaurant table with Mediterranean dishes and lemons.</desc>
+  <rect width="720" height="520" fill="#FBDABB"/>
+  <circle cx="590" cy="90" r="72" fill="#F4CE14" opacity=".9"/>
+  <circle cx="140" cy="390" r="94" fill="#F4CE14" opacity=".55"/>
+  <rect x="95" y="112" width="530" height="310" rx="42" fill="#495E57"/>
+  <rect x="130" y="156" width="460" height="224" rx="32" fill="#FFFFFF"/>
+  <circle cx="260" cy="268" r="82" fill="#EDEFEE"/>
+  <circle cx="260" cy="268" r="56" fill="#EE9972"/>
+  <path d="M225 260c34-42 67-20 83 13-28 22-56 32-83-13Z" fill="#495E57"/>
+  <circle cx="448" cy="246" r="56" fill="#EDEFEE"/>
+  <path d="M415 250c21-39 54-39 72 1-17 23-54 28-72-1Z" fill="#F4CE14"/>
+  <rect x="390" y="320" width="126" height="18" rx="9" fill="#333333" opacity=".75"/>
+  <rect x="390" y="348" width="96" height="14" rx="7" fill="#333333" opacity=".45"/>
+  <path d="M146 165 104 80M574 165l42-85" stroke="#333333" stroke-width="12" stroke-linecap="round" opacity=".35"/>
+</svg>
